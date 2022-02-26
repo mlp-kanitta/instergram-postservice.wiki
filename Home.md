@@ -102,9 +102,23 @@ After start application success fully, an api should be ready to test at `http:/
 `}`
 
 - DELETE /posts/{id} - Delete post by ID
-Request:
-Response Success:
+**Request:**
+`curl -X DELETE "http://localhost:8081/v1/posts/6dfaeb19-c860-4740-999c-6f9330de50f6" -H "accept: */*" -H "userid: userTest2"`
+
+**Response Success:**
+`{`
+  `"code": "1000",`
+  `"message": "Deleted post successfully",`
+  `"data": null`
+`}`
 
 - PATCH  /posts/{id} - Update post by ID
-Request:
-Response Success:
+**Request:**
+`curl -X PATCH "http://localhost:8081/v1/posts/b0c983e1-c940-44df-8aa2-048ae8562d47?caption=updated%20new%20caption" -H "accept: */*" -H "userid: userTest2"`
+
+**Response Success:**
+`{`
+  `"code": "1000",`
+  `"message": "Post updated successfully",`
+  `"data": null`
+`}`
